@@ -1,0 +1,4 @@
+status,total_orders,missing_delivery_minutes,available_delivery_minutes,missing_percentage
+CANCELLED,8661,8661,0,100.0
+DELIVERED,316981,0,316981,0.0
+REFUNDED,10005,10005,0,100.0

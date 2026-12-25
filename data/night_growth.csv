@@ -1,0 +1,3 @@
+launch_period,order_period,total_orders,delivered_orders,delivered_gmv,refund_amount,net_gmv,net_revenue,contribution,delivery_success_rate,average_order_value
+Post-Launch,Night,32081,29343,13940154.26,517112.52,13423041.74,2974715.2428,1067420.2428000001,91.46535332439761,475.07597246361996
+Pre-Launch,Night,1461,0,0.0,494798.04,-494798.04,-108855.5688,-108855.5688,0.0,
